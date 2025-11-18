@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain_core
+langChain-google-genai
+google-generativeai
+dotenv
+
+# Huggingface integration
+langChain-Huggingface
+Huggingface-hub
